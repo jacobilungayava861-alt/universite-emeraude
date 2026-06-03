@@ -1,0 +1,279 @@
+/* ==========================
+   RESET GENERAL
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background:#f4f7fb;
+    color:#333;
+    line-height:1.6;
+}
+
+/* ==========================
+   ENTETE
+========================== */
+
+header{
+    background:linear-gradient(135deg,#004aad,#0080ff);
+    color:white;
+    text-align:center;
+    padding:70px 20px;
+}
+
+header h1{
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+header p{
+    max-width:900px;
+    margin:15px auto;
+    font-size:18px;
+}
+
+.groupe-boutons{
+    margin-top:30px;
+}
+
+.btn{
+    display:inline-block;
+    background:white;
+    color:#004aad;
+    text-decoration:none;
+    padding:12px 25px;
+    margin:8px;
+    border-radius:8px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#f0f0f0;
+    transform:translateY(-3px);
+}
+
+/* ==========================
+   SECTION ETAPES
+========================== */
+
+.etapes{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+    padding:60px 20px;
+}
+
+.carte{
+    background:white;
+    width:320px;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+    transition:0.3s;
+}
+
+.carte:hover{
+    transform:translateY(-5px);
+}
+
+.carte h2{
+    color:#004aad;
+    margin-bottom:15px;
+}
+
+.carte p{
+    text-align:justify;
+}
+
+/* ==========================
+   FILIERES
+========================== */
+
+.filieres{
+    padding:60px 20px;
+}
+
+.titre-filieres{
+    text-align:center;
+    color:#004aad;
+    font-size:38px;
+    margin-bottom:40px;
+}
+
+.grille-filieres{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.bloc-filiere{
+    background:white;
+    border-radius:12px;
+    padding:25px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+    transition:0.3s;
+}
+
+.bloc-filiere:hover{
+    transform:translateY(-5px);
+}
+
+.bloc-filiere h2{
+    color:#004aad;
+    text-align:center;
+    margin-bottom:15px;
+    font-size:22px;
+}
+
+.bloc-filiere ul{
+    padding-left:20px;
+}
+
+.bloc-filiere li{
+    margin-bottom:10px;
+}
+
+/* ==========================
+   TABLEAUX
+========================== */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+    background:white;
+}
+
+table th{
+    background:#004aad;
+    color:white;
+}
+
+table th,
+table td{
+    border:1px solid #ddd;
+    padding:12px;
+    text-align:left;
+}
+
+/* ==========================
+   FORMULAIRES
+========================== */
+
+form{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+    max-width:700px;
+    margin:30px auto;
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:6px;
+}
+
+button{
+    background:#004aad;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#003580;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer{
+    background:#004aad;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:768px){
+
+    header h1{
+        font-size:30px;
+    }
+
+    .etapes{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .carte{
+        width:100%;
+        max-width:400px;
+    }
+    /* ==========================
+   FOOTER UNIVERSITAIRE
+========================== */
+
+footer{
+    background:#111;
+    color:white;
+    margin-top:60px;
+}
+
+.footer-contenu{
+    display:flex;
+    justify-content:space-around;
+    flex-wrap:wrap;
+    padding:40px 20px;
+}
+
+.footer-section{
+    width:300px;
+    margin:15px;
+}
+
+.footer-section h3{
+    color:#4da6ff;
+    margin-bottom:15px;
+}
+
+.footer-section p{
+    margin-bottom:10px;
+}
+
+.footer-section a{
+    color:white;
+    text-decoration:none;
+}
+
+.footer-section a:hover{
+    color:#4da6ff;
+}
+
+.footer-bas{
+    text-align:center;
+    padding:20px;
+    background:#000;
+    border-top:1px solid #333;
+}
+
